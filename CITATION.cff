@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Jika menggunakan data ini, sebutkan kedua penulisnya."
+title: "GeoAI with Python Dataset"
+type: dataset
+authors:
+  - name: "Sudianto"
+  - family-names: "Pratama"
+    given-names: "Rizal Wahyu"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+url: "https://github.com/rizaledc/GeoAI-with-Python-Dataset"
